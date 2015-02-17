@@ -1,5 +1,5 @@
 PCL version is actually base on **ADAL V3.O alpha** and is actually consider as **unstable**.
-**# DO NOT USE IT IN PRODUCTION ENVIRONMENT !**
+# DO NOT USE IT IN PRODUCTION ENVIRONMENT !
 
 The pre-release of Active Directory Azure Library on nuget only target Classic API for Xamarin application. On this repository, it's work on iOS with a Xamarin Unified API custom library.
 
